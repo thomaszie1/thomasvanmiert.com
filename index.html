@@ -25,6 +25,10 @@ h1 { font-size: clamp(32px, 5vw, 42px); font-weight: 900; line-height: 1.05; let
 .way summary { display: grid; grid-template-columns: 140px minmax(0, 1fr) 20px; gap: 4px 28px; align-items: center; padding: 26px 0; cursor: pointer; list-style: none; }
 .way summary::-webkit-details-marker { display: none; }
 .way h2 { font-size: 22px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.2; }
+.logo { display: block; width: 128px; height: auto; }
+.logo.bl { width: 118px; }
+.url { display: block; width: fit-content; margin-top: 4px; color: var(--ink); font-weight: 500; text-underline-offset: 4px; }
+main { border-bottom: 1px solid var(--line); }
 .line1, .more p { color: var(--muted); }
 .plus { position: relative; width: 20px; height: 20px; }
 .plus::before, .plus::after { content: ""; position: absolute; left: 2px; right: 2px; top: 9px; height: 2px; background: var(--ink); transition: transform .2s; }
@@ -37,9 +41,6 @@ h1 { font-size: clamp(32px, 5vw, 42px); font-weight: 900; line-height: 1.05; let
 .btn:hover { background: var(--mint); color: var(--ink); }
 .btn.line { margin-top: 16px; background: var(--paper); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
 .btn.line:hover { background: var(--ink); color: #fff; }
-footer { display: flex; flex-wrap: wrap; gap: 0 28px; padding-top: 18px; border-top: 1px solid var(--line); }
-footer a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 500; text-decoration: none; }
-footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
 a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .plus::before, .plus::after { transition: none; } }
 @media (max-width: 620px) {
@@ -47,6 +48,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outlin
   .who img { width: 132px; height: 132px; }
   .way summary { grid-template-columns: minmax(0, 1fr) 20px; padding: 22px 0; }
   .line1 { grid-column: 1; grid-row: 2; }
+  .logo { margin-bottom: 8px; }
   .plus { grid-column: 2; grid-row: 1 / 3; }
   .more { padding: 0 0 28px; }
 }
@@ -64,7 +66,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outlin
   </header>
   <main>
     <details class="way">
-      <summary><h2>Flowboost</h2><span class="line1">Grow your revenue with Google Ads, Meta Ads and SEO, run by our team.</span><span class="plus" aria-hidden="true"></span></summary>
+      <summary><h2><img class="logo" src="logos/flowboost.svg" alt="Flowboost" width="200" height="23"></h2><span class="line1">Grow your revenue with Google Ads, Meta Ads and SEO, run by our team. <a class="url" href="https://flowboost.com">flowboost.com</a></span><span class="plus" aria-hidden="true"></span></summary>
       <div class="more">
         <p>Flowboost is the marketing agency I co-founded. Our specialists run your Google Ads, Meta Ads, SEO, e-mail marketing and conversion optimization, and show you what really moves your revenue.</p>
         <p>We also build our own software. With the Flowboost app you watch your ad accounts yourself, and you can talk to your Google Ads from Claude. Our free Google Ads scripts have been downloaded more than 12,000 times.</p>
@@ -72,7 +74,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outlin
       </div>
     </details>
     <details class="way">
-      <summary><h2>Backlink</h2><span class="line1">Order backlinks on 25,000+ sites in 50 markets, also from Claude and ChatGPT.</span><span class="plus" aria-hidden="true"></span></summary>
+      <summary><h2><img class="logo bl" src="logos/backlink.png" alt="Backlink" width="1000" height="215"></h2><span class="line1">Order backlinks on 25,000+ sites in 50 markets, also from Claude and ChatGPT. <a class="url" href="https://www.trybacklink.com/">trybacklink.com</a></span><span class="plus" aria-hidden="true"></span></summary>
       <div class="more">
         <p>Backlink is the marketplace where you order backlinks and brand mentions directly from publishers. They help you rank higher in Google and get mentioned in AI answers.</p>
         <p>You can search and order on the platform yourself, do it from your own AI assistant with the Backlink MCP, or have our team take care of everything.</p>
@@ -89,9 +91,6 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outlin
       </div>
     </details>
   </main>
-  <footer>
-    <a href="mailto:thomas@flowboost.com">thomas@flowboost.com</a>
-  </footer>
 </div>
 </body>
 </html>
