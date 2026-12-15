@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Thomas van Miert</title>
+<meta name="claude:search" content="Personal one-page website of Thomas van Miert. A small white page with a portrait and three expandable rows for ways to work together: marketing with Flowboost, backlinks through Backlink, and booking Thomas as a speaker.">
+<meta name="description" content="Three ways to work with Thomas van Miert: Flowboost, Backlink, or as a speaker at your event.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* Layout: one narrow white column in the style of the Backlink speaker kit. Portrait and name, then three rows. */
+@font-face { font-family: Satoshi; font-weight: 400; font-display: swap; src: url(fonts/satoshi-400.woff2) format("woff2"); }
+@font-face { font-family: Satoshi; font-weight: 500; font-display: swap; src: url(fonts/satoshi-500.woff2) format("woff2"); }
+@font-face { font-family: Satoshi; font-weight: 700; font-display: swap; src: url(fonts/satoshi-700.woff2) format("woff2"); }
+@font-face { font-family: Satoshi; font-weight: 900; font-display: swap; src: url(fonts/satoshi-900.woff2) format("woff2"); }
+:root { --paper: #ffffff; --ink: #13201a; --muted: #4a5750; --line: #e1e4de; --green: #12715b; --mint: #6fdba4; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.5 Satoshi, "Helvetica Neue", Arial, sans-serif; }
+h1, h2, p { margin: 0; }
+.page { max-width: 760px; margin: 0 auto; padding: clamp(36px, 8vh, 88px) 24px 32px; }
+.who { display: flex; align-items: center; gap: 28px; margin-bottom: 44px; }
+.who img { flex: none; width: 168px; height: 168px; object-fit: cover; border-radius: 20px; }
+h1 { font-size: clamp(32px, 5vw, 42px); font-weight: 900; line-height: 1.05; letter-spacing: -0.03em; }
+.who p { margin-top: 10px; max-width: 46ch; font-size: 18px; color: var(--muted); }
+.way { border-top: 1px solid var(--line); }
+.way summary { display: grid; grid-template-columns: 140px minmax(0, 1fr) 20px; gap: 4px 28px; align-items: center; padding: 26px 0; cursor: pointer; list-style: none; }
+.way summary::-webkit-details-marker { display: none; }
+.way h2 { font-size: 22px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.2; }
+.line1, .more p { color: var(--muted); }
+.plus { position: relative; width: 20px; height: 20px; }
+.plus::before, .plus::after { content: ""; position: absolute; left: 2px; right: 2px; top: 9px; height: 2px; background: var(--ink); transition: transform .2s; }
+.plus::after { transform: rotate(90deg); }
+.way[open] .plus::after { transform: rotate(0); }
+.more { display: grid; gap: 14px; padding: 0 48px 32px 168px; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin-top: 6px; }
+.text { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 500; text-underline-offset: 4px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 148px; padding: 0 18px; border-radius: 10px; background: var(--ink); color: #fff; font-size: 16px; font-weight: 700; text-decoration: none; transition: background .15s, color .15s; }
+.btn:hover { background: var(--mint); color: var(--ink); }
+.btn.line { margin-top: 16px; background: var(--paper); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.btn.line:hover { background: var(--ink); color: #fff; }
+footer { display: flex; flex-wrap: wrap; gap: 0 28px; padding-top: 18px; border-top: 1px solid var(--line); }
+footer a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 500; text-decoration: none; }
+footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .plus::before, .plus::after { transition: none; } }
+@media (max-width: 620px) {
+  .who { flex-direction: column; align-items: flex-start; gap: 20px; margin-bottom: 32px; }
+  .who img { width: 132px; height: 132px; }
+  .way summary { grid-template-columns: minmax(0, 1fr) 20px; padding: 22px 0; }
+  .line1 { grid-column: 1; grid-row: 2; }
+  .plus { grid-column: 2; grid-row: 1 / 3; }
+  .more { padding: 0 0 28px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="who">
+    <img src="thomas.jpg" alt="Portrait of Thomas van Miert" width="399" height="400">
+    <div>
+      <h1>Thomas van Miert</h1>
+      <p>I'm co-owner of Flowboost Group, the company behind Flowboost and Backlink. We help businesses get found and grow online. There are three ways we can work together.</p>
+      <a class="btn line" href="https://www.linkedin.com/in/thomas-van-miert/">Connect on LinkedIn</a>
+    </div>
+  </header>
+  <main>
+    <details class="way">
+      <summary><h2>Flowboost</h2><span class="line1">Grow your revenue with Google Ads, Meta Ads and SEO, run by our team.</span><span class="plus" aria-hidden="true"></span></summary>
+      <div class="more">
+        <p>Flowboost is the marketing agency I co-founded. Our specialists run your Google Ads, Meta Ads, SEO, e-mail marketing and conversion optimization, and show you what really moves your revenue.</p>
+        <p>We also build our own software. With the Flowboost app you watch your ad accounts yourself, and you can talk to your Google Ads from Claude. Our free Google Ads scripts have been downloaded more than 12,000 times.</p>
+        <div class="go"><a class="btn" href="https://flowboost.com">Visit Flowboost</a></div>
+      </div>
+    </details>
+    <details class="way">
+      <summary><h2>Backlink</h2><span class="line1">Order backlinks on 25,000+ sites in 50 markets, also from Claude and ChatGPT.</span><span class="plus" aria-hidden="true"></span></summary>
+      <div class="more">
+        <p>Backlink is the marketplace where you order backlinks and brand mentions directly from publishers. They help you rank higher in Google and get mentioned in AI answers.</p>
+        <p>You can search and order on the platform yourself, do it from your own AI assistant with the Backlink MCP, or have our team take care of everything.</p>
+        <div class="go"><a class="btn" href="https://www.trybacklink.com/">Visit Backlink</a><a class="text" href="https://www.trybacklink.com/mcp">About the Backlink MCP</a></div>
+      </div>
+    </details>
+    <details class="way">
+      <summary><h2>Speaker</h2><span class="line1">Book my talk: how to make MCP your new sales channel.</span><span class="plus" aria-hidden="true"></span></summary>
+      <div class="more">
+        <p>MCP has become a hugely important sales channel. Customers now search, compare and order straight from ChatGPT or Claude, so your product needs to be available there.</p>
+        <p>That is the story I want to share: why this matters for your business, how we built this channel at Backlink with a team of three, and what we learned along the way.</p>
+        <p>It is especially interesting for agencies and service companies that build their own products. The talk takes 20 or 40 minutes, in English or Dutch.</p>
+        <div class="go"><a class="btn" href="thomas-van-miert-speaker-sheet.pdf" download>Download speaker sheet</a><a class="text" href="https://www.youtube.com/watch?v=9dZ6Gy5O86M">Watch a webinar (in Dutch)</a></div>
+      </div>
+    </details>
+  </main>
+  <footer>
+    <a href="mailto:thomas@flowboost.com">thomas@flowboost.com</a>
+  </footer>
+</div>
+</body>
+</html>
